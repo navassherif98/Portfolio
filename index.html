@@ -1,579 +1,95 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="google-site-verification" content="ootDxYjotCW8uPE6pws7Np7mOCpHvtSzzq25vuBj3L8" />
-    <title>Navas Portfolio</title>
-	<link rel="icon" href="assets/img/blog/icon.png">
-
-	<meta property="og:title" content="Navas Portfolio">
-	<meta property="og:image" content="https://raw.githubusercontent.com/navassherif98/Portfolio/master/assets/img/blog/Thumbnail.jpg">
-	<meta property="og:url" content="https://navassherif98.github.io/Portfolio/">
-	<meta property="og:description" content="Portfolio : Check it out !">
-
-	<!-- css plugin -->
-	<link rel="stylesheet" href="assets/css/bootstrap.min.css">
-	<link rel="stylesheet" href="assets/css/font-awesome.min.css">
-	<link rel="stylesheet" href="assets/css/magnific-popup.css">
-	<link rel="stylesheet" href="assets/css/flexslider.css">
-	<link rel="stylesheet" href="assets/css/aos.css">
-	
-
-    <!-- main css -->
-	<link rel="stylesheet" href="assets/css/style.css">
-	<link rel="stylesheet" href="assets/css/style-responsives.css">
-		
-	
-	
-
-    <!-- google fonts -->
-	<link href="https://fonts.googleapis.com/css?family=Hind:600|Lato:300,400" rel="stylesheet">
-
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#f7faff" name="theme-color"/>
+<meta content="Navas Sherif is a Senior AI/ML Engineer focused on enterprise AI platforms and agentic systems, with foundations in backend engineering, cloud and data platforms." name="description"/>
+<meta content="Navas Sherif — Senior AI/ML Engineer" property="og:title"/>
+<meta content="Enterprise AI, agentic systems, platform engineering, and a foundation in data engineering." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://navassherif98.github.io/Portfolio/assets/social-preview.jpg" property="og:image"/>
+<meta content="light" name="color-scheme"/>
+<title>Navas Sherif | Senior AI/ML Engineer</title>
+<link href="assets/navas-mark.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="script.js"></script>
+<meta content="https://navassherif98.github.io/Portfolio/" property="og:url"/><meta content="Navas Sherif — Portfolio" property="og:site_name"/><meta content="summary_large_image" name="twitter:card"/><meta content="Navas Sherif | Senior AI/ML Engineer" name="twitter:title"/><meta content="Enterprise AI, ML engineering, cloud and data platform experience." name="twitter:description"/><link href="https://navassherif98.github.io/Portfolio/" rel="canonical"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Navas Sherif","jobTitle":"Senior AI/ML Engineer","worksFor":{"@type":"Organization","name":"Tiger Analytics"},"url":"https://navassherif98.github.io/Portfolio/","sameAs":["https://www.linkedin.com/in/navassherif","https://github.com/navassherif98"],"knowsAbout":["Agentic AI","LangGraph","LangChain","Model Context Protocol","Machine Learning","MLOps","Python","Cloud Computing","Data Engineering"]}</script><link href="v6.css" rel="stylesheet"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Navas Sherif - Senior AI/ML Engineer at Tiger Analytics" property="og:image:alt"/><meta content="https://navassherif98.github.io/Portfolio/assets/social-preview.jpg" name="twitter:image"/></head>
 <body>
-    
-    <!-- // PRELOADER BEGIN -->
-	<!-- <div id="preloader">
-		<div id="status">
-			<div class="loader-revolve center">
-				<span></span>
-			</div>
-		</div>
-	</div> -->
-	<!-- // PRELOADER END -->
-
-	<div class="svg hide" id="svg"></div>
-
-	
-
-    <!-- // NAVIGATION BEGIN -->
-	<div id="navigation">
-		<div class="container">
-			<div class="row">
-				<div class="col-sm-3">
-					<div class="logo">
-						<img src="assets/img/blog/icon.png" alt="" style="height: 35px; width: 35px; float: left; margin-top: -10px;">
-						<a href="#" style="padding-left: 50px;">NS Creations</a>
-					</div>
-				</div>
-
-				<div class="col-sm-9">
-					<div class="navigation-menu">
-						<div class="navbar">
-							<div class="navbar-header">
-								<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-									<span class="sr-only">Toggle navigation</span>
-									<span class="icon-bar"></span>
-									<span class="icon-bar"></span>
-									<span class="icon-bar"></span>
-								</button>
-							</div>
-
-							<div class="navbar-collapse collapse">
-								<ul class="nav navbar-nav navbar-right">
-									<li><a class="active smoth-scroll" href="#home">Home</a></li>
-									<li><a class="smoth-scroll" href="#about">About</a></li>
-									<li><a class="smoth-scroll" href="#portfolio">Projects</a></li>
-									<li><a class="smoth-scroll" href="#contact">Contact</a></li>
-								</ul>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-	<!-- // NAVIGATION END -->
-
-
-    <!-- // HOME BEGIN -->
-	<div id="home" class="home-bg" style="background-image: url('assets/img/blog/bgwall.webp')" data-stellar-background-ratio="0.6">
-		<div class="overlay">
-			<div class="container">
-				<div class="row">
-					<div class="home-text">
-						<div class="profile-pic" data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300"
-						 data-aos-offset="0">
-							<img src="assets/img/blog/Me.jpg" />
-						</div>
-
-						<div data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0">
-							<h1>Hi, I'm Navas</h1>
-							<h3 id="text-rotator">
-								<div>Data Science Enthusiast</div>
-								<div>Spark Scala Developer</div>
-								<div>Data Engineer</div>
-								<div>Big Data Developer</div>
-							</h3>
-						</div>
-					</div>
-					<a class="smoth-scroll" href="#about"><i class="fa fa-angle-down arrow"></i></a>
-				</div>
-			</div>
-		</div>
-	</div>
-	<!-- // HOME END -->
-
-
-    <!-- // ABOUT BEGIN -->
-	<section id="about">
-		<div class="container">
-			<div class="row">
-				<div class="description col-md-6 col-sm-6 col-xs-12">
-					<h2>Hello, I am Navas Sherif</h2>
-					<h4>Associate Software Developer at <a style="color:Black;" href="https://www.iqvia.com/">IQVIA</a></h4>
-					<p>Welcome to my portfolio website!<br>I am a passionate Data Engineer with 3+ years of experience in Big Data . Proficient in designing scalable data solutions, optimizing pipelines, and leveraging advanced analytics. Skilled in Hadoop, Spark, Python and SQL for efficient data processing. Strong problem-solving abilities with expertise in data modeling, database management and ETL processes.<br><br>
-
-					Through this website, you will discover a collection of my projects and certifications that showcase my abilities and creative problem-solving approach.If you're seeking a Data Engineer who is passionate about delivering excellence, let's connect and collaborate on creating something remarkable together.
-					<!-- <button id="idaboutcollapse" class="btn btn-link collapsed " data-toggle="collapse" data-target="#aboutcollapse" aria-expanded="false" aria-controls="aboutcollapse">
-						show more
-					  </button>
-					<div id="aboutcollapse" class="collapse" aria-labelledby="headingThree" data-parent="#accordion"><p>
-					Through this website, you will discover a collection of my projects and certifications that showcase my abilities and creative problem-solving approach.If you're seeking a Data Engineer who is passionate about delivering excellence, let's connect and collaborate on creating something remarkable together.</div></p> -->
-				</p>
-					
-
-					<ul class="social-icons">
-						<li><a href="https://www.instagram.com/navas_sherif_/"><i class="fa fa-instagram"></i></a></li>
-						<li><a href="https://github.com/navassherif98"><i class="fa fa-github"></i></a></li>
-						<li><a href="https://www.linkedin.com/in/navassherif/"><i class="fa fa-linkedin"></i></a></li>
-						<li><a href="https://www.linkedin.com/in/navassherif/"><i class="fa fa-hackerank"></i></a></li>
-					</ul>
-
-					<p>
-						<a href="assets/Navas_Sherif_I_Resume.pdf" class="btn btn-dark with-arrow smoth-scroll" download>My Resume
-							<i class="fa fa-download"></i>
-						</a>
-					</p>
-				</div>
-
-				<div class="facts col-md-6 col-sm-6 col-xs-12">
-					<div class="row ">
-						<div class="col-md-4 col-sm-4 col-xs-12 text-center ">
-							<div class="count-item">
-								<div class="numscroller" data-slno='1' data-min='0' data-max='11' data-delay='3' data-increment="1">11</div>
-								<div class="count-name-intro">Project done</div>
-							</div>
-						</div>
-						<div id="badge" class="col-md-8 col-sm-8 col-xs-12 float-center" style="object-fit: cover;padding-left: 5px;">
-							<img src="assets/img/blog/Badges.jpg" style="height: 150px;" alt="">
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- // ABOUT END -->
-
-
-	<!-- // SKILLS BEGIN -->
-	<section id="skills">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-12 text-center">
-					<h2>My Skills</h2>
-				</div>
-
-				<div class="col-md-5 col-sm-6 col-xs-12">
-					<div class="progress-box">
-						<p>Python
-							<span class="color-heading pull-right">91%</span>
-						</p>
-						<div class="progress">
-							<div class="progress-bar bg-color-base" role="progressbar" data-width="91"></div>
-						</div>
-					</div>
-				</div>
-
-				<div class="col-md-5 col-sm-6 col-xs-12 skills-right">
-					<div class="progress-box">
-						<p>SQL
-							<span class="color-heading pull-right">95%</span>
-						</p>
-						<div class="progress">
-							<div class="progress-bar bg-color-base" role="progressbar" data-width="88"></div>
-						</div>
-					</div>
-				</div>
-
-				<div class="col-md-5 col-sm-6 col-xs-12 skills-right">
-					<div class="progress-box">
-						<p>Apache Spark
-							<span class="color-heading pull-right">79%</span>
-						</p>
-						<div class="progress">
-							<div class="progress-bar bg-color-base" role="progressbar" data-width="79"></div>
-						</div>
-					</div>
-				</div>
-
-				<div class="col-md-5 col-sm-6 col-xs-12">
-					<div class="progress-box">
-						<p>Big Data
-							<span class="color-heading pull-right">85%</span>
-						</p>
-						<div class="progress">
-							<div class="progress-bar bg-color-base" role="progressbar" data-width="85"></div>
-						</div>
-					</div>
-				</div>
-
-				<div class="col-md-5 col-sm-6 col-xs-12">
-					<div class="progress-box">
-						<p>Scala
-							<span class="color-heading pull-right">82%</span>
-						</p>
-						<div class="progress">
-							<div class="progress-bar bg-color-base" role="progressbar" data-width="82"></div>
-						</div>
-					</div>
-				</div>
-
-				<div class="col-md-5 col-sm-6 col-xs-12 skills-right">
-					<div class="progress-box">
-						<p>Azure Databricks
-							<span class="color-heading pull-right">85%</span>
-						</p>
-						<div class="progress">
-							<div class="progress-bar bg-color-base" role="progressbar" data-width="85"></div>
-						</div>
-					</div>
-				</div>
-
-				<div class="col-md-5 col-sm-6 col-xs-12 skills-right">
-					<div class="progress-box">
-						<p>PySpark
-							<span class="color-heading pull-right">90%</span>
-						</p>
-						<div class="progress">
-							<div class="progress-bar bg-color-base" role="progressbar" data-width="90"></div>
-						</div>
-					</div>
-				</div>
-
-				<div class="col-md-5 col-sm-6 col-xs-12">
-					<div class="progress-box">
-						<p>Apache Airflow
-							<span class="color-heading pull-right">78%</span>
-						</p>
-						<div class="progress">
-							<div class="progress-bar bg-color-base" role="progressbar" data-width="78"></div>
-						</div>
-					</div>
-				</div>
-
-
-			</div>
-		</div>
-	</section>
-	<!-- // SKILLS END -->
-
-
-	<!-- // PORTFOLIO BEGIN -->
-
-	<section id="portfolio">
-		<div class="container">
-			<div class="row">
-				<div data-aos="fade-up">
-					<div class="col-md-12 text-center">
-						<h2>Projects</h2>
-					</div>
-
-					<div class="col-md-12 col-sm-12 col-xs-12">
-						<div class="filter-btn col-md-12 text-center">
-							<div class="filter active" data-filter="all">All</div>
-							<div class="filter" data-filter=".website">Website</div>
-							<div class="filter" data-filter=".app">App</div>
-							<div class="filter lst-cld" data-filter=".deeplearning">AI / Machine Learning</div>
-						</div>
-
-						<div id="port-image" class="container">
-							<div class="card deeplearning grid mix">
-							  <div class="card-header">
-								<img src="assets/img/projects/Recipe_Generation_From_Food_Images.webp" alt="rover" />
-							  </div>
-							  <div class="card-body">
-								<span class="tag tag-teal">AI / Machine Learning</span>
-								<h4>
-								 Recipe Generation From Food Images
-								</h4>
-								<div>
-								<a href="https://github.com/navassherif98/Recipe-Generation-from-Food-Image" class="btn btn-success">View on Github</a>
-								</div>
-								<div class="user"> 
-								</div>
-							  </div>
-							</div>
-							<div class="card app grid mix">
-							  <div class="card-header">
-								<img src="assets/img/projects/Dash_4U Analysis.webp" alt="ballons" />
-							  </div>
-							  <div class="card-body">
-								<span class="tag tag-purple">App</span>
-								<h4>
-									Business Analytics Application using Dash
-								</h4>
-								<div>
-									<a href="https://github.com/navassherif98/Dash_4U-Analysis" class="btn btn-success">View on Github</a>
-								</div>
-								
-							
-								<div class="user">
-								</div>
-							  </div>
-							</div>
-							<div class="card website grid mix">
-							  <div class="card-header">
-								<img src="assets/img/projects/4U_Shop.webp" alt="city" />
-							  </div>
-							  <div class="card-body">
-								<span class="tag tag-pink">Website</span>
-								<h4>
-								  Website for 4u Mens & Sports Retail shop
-								</h4>
-								<div>
-									<a href="https://navassherif98.github.io/Website-4U_Mens_and_Sports/" class="btn btn-primary">Demo</a>
-									<a href="https://github.com/navassherif98/Website-4U_Mens_and_Sports" class="btn btn-success">View on Github</a>
-								</div>
-								<div class="user">
-								</div>
-							  </div>
-							</div>
-							<div id="space"></div>
-							<div class="card Website grid mix">
-								<div class="card-header">
-								  <img src="assets/img/projects/TKM_Complex.webp" alt="rover" />
-								</div>
-								<div class="card-body">
-								  <span class="tag tag-pink">Webiste</span>
-								  <h4>
-								   Website for TKM Shopping Complex
-								  </h4>
-								  <div>
-									<a href="https://tkmcomplex.herokuapp.com/" class="btn btn-primary">Demo</a>
-									<a href="https://github.com/navassherif98/Website-TKM_Complex" class="btn btn-success">View on Github</a>
-								  </div>
-								  <div class="user"> 
-								  </div>
-								</div>
-							  </div>
-							  <div class="card app grid mix">
-								<div class="card-header">
-								  <img src="assets/img/projects/Excel_POS.webp" alt="ballons" />
-								</div>
-								<div class="card-body">
-								  <span class="tag tag-purple">App</span>
-								  <h4>
-									Billing Software using Excel
-								  </h4>
-								  <div>
-									<a href="https://github.com/navassherif98/POS_Using_Excel" class="btn btn-success">View on Github</a>
-								  </div>
-								  <div class="user">
-								  </div>
-								</div>
-							  </div>
-							  <div class="card app grid mix">
-								<div class="card-header">
-								  <img src="assets/img/projects/Flask_Blog.webp" alt="city" />
-								</div>
-								<div class="card-body">
-								  <span class="tag tag-purple">App</span>
-								  <h4>
-									Flask : Blog Application
-								  </h4>
-								  <div>
-									<a href="https://flaskecblog.herokuapp.com/" class="btn btn-primary">Demo</a>
-									<a href="https://github.com/navassherif98/Flaskapp-EC_Blog" class="btn btn-success">View on Github</a>
-								  </div>
-								  <div class="user">
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- // PORTFOLIO END -->
-
-	<!-- // HIRE BEGIN -->
-	<section id="hire">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-9 col-sm-6 col-xs-12">
-					<h2>Hire Me</h2>
-					<p>
-						Graduation is not the end; it's the beginning for the success.<br>
-						and I am Ready for it !
-					</p>
-				</div>
-
-				<div class="col-md-3 col-sm-6 col-xs-12">
-					<p>
-						<a href="#contact" class="btn btn-dark btn-lg smoth-scroll">Get in Touch</a>
-					</p>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- // HIRE END -->
-
-	<!-- // Certificates -->
-
-	<section id="certificates">
-		<div class="container">
-			
-			<div style="text-align:center">
-				<h2>Certificates</h2>
-			</div>
-			
-			
-			
-			<!-- The four columns -->
-			<div class="row">
-
-				<div class="grid col-md-4 col-sm-6 col-xs-12">
-					
-					<a href="assets/img/certificates/IBM Data Science.webp" class="image-popup">
-					<img src="assets/img/certificates/IBM Data Science.webp" alt="Snow" style="width:90%" onclick="myFunction(this);"></a>
-				</div>
-
-				<div class="grid col-md-4 col-sm-6 col-xs-12">
-					<a href="assets/img/certificates/AzureDatabricks.webp" class="image-popup">
-					<img src="assets/img/certificates/AzureDatabricks.webp" alt="Nature" style="width:90%" onclick="myFunction(this);"></a>
-				</div>
-
-				<div class="grid col-md-4 col-sm-6 col-xs-12"><a href="assets/img/certificates/Coursera PYTHON DataStructure.webp" class="image-popup">
-					<img src="assets/img/certificates/Coursera PYTHON DataStructure.webp" alt="Lights" style="width:90%" onclick="myFunction(this);"></a>
-					</div>
-
-				<div class="grid col-md-4 col-sm-6 col-xs-12"><a href="assets/img/certificates/Udemy Python for DataScience and Machine Learning Bootcamp (UC-eeb367d1-eda5-47e7-817f-28c0ca6c242f).webp" class="image-popup">
-				<img src="assets/img/certificates/Udemy Python for DataScience and Machine Learning Bootcamp (UC-eeb367d1-eda5-47e7-817f-28c0ca6c242f).webp" alt="Mountains" style="width:90%" onclick="myFunction(this);"></a>
-				</div>
-
-				<div class="grid col-md-4 col-sm-6 col-xs-12"><a href="assets/img/certificates/Azure-Data-Fundamentals.webp" class="image-popup">
-				<img src="assets/img/certificates/Azure-Data-Fundamentals.webp" alt="Lights" style="width:90%" onclick="myFunction(this);"></a>
-				</div>
-			
-				<div class="grid col-md-4 col-sm-6 col-xs-12"><a href="assets/img/certificates/ScalaUdemy.webp" class="image-popup">
-					<img src="assets/img/certificates/ScalaUdemy.webp" alt="Lights" style="width:90%" onclick="myFunction(this);"></a>
-					</div>
-
-				
-			</div>
-		
-		</div>
-	</section>
-
-
-	<!-- // Certificates End-->
-	
-	<!-- // CONTACT BEGIN -->
-	<section id="contact">
-		<div class="container text-center">
-			<div class="row">
-				<div class="col-md-12 text-center">
-					<h2>Contact Me</h2>
-				</div>
-
-				<div class="address-icons col-md-8 col-md-offset-2">
-					<div class="col-md-4 col-sm-4">
-						<i class="fa fa-envelope fa-2x"></i>
-						<p>Navassherif2023@gmail.com</p>
-					</div>
-
-					<div class="col-md-4 col-sm-4">
-						<i class="fa fa-map-marker fa-2x"></i>
-						<p>Thayal House , Mundur
-							<br> Palakkad, Kerala, India <br>Pin: 678592
-						</p>
-					</div>
-
-					<div class="col-md-4 col-sm-4">
-						<i class="fa fa-phone fa-2x"></i>
-						<p>+91 892 195 4946</p>
-					</div>
-					<div class="clearfix"></div>
-				</div>
-
-				<div class="col-md-8 col-md-offset-2">
-					<form id="contact-form" name="contact" action="https://formspree.io/f/xnqlvjrq" method="post">
-						<div class="row">
-							<div class="col-md-6 col-sm-6">
-								<div class="form-group">
-									<input type="text" name="name" id="name" class="form-control" placeholder="Name" required>
-									<p class="help-block text-danger"></p>
-								</div>
-							</div>
-							<div class="col-md-6 col-sm-6">
-								<div class="form-group">
-									<input type="email" name="email" id="email" class="form-control" placeholder="Email" required>
-									<p class="help-block text-danger"></p>
-								</div>
-							</div>
-						</div>
-						<div class="form-group">
-							<textarea name="message" id="message" class="form-control" rows="4" placeholder="Message..." required></textarea>
-							<p class="help-block text-danger"></p>
-						</div>
-
-						
-						<div class="col-md-12 col-xs-12">
-							<button id="submit" type="submit" name="submit" class="btn btn-dark">Send Message</button>
-						</div>
-
-						<p id="contact-form-status"></p>
-						
-					</form>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- // CONTACT END -->
-
-	<!-- // FOOTER BEGIN -->
-	<footer id="footer">
-		<div class="container">
-			<div class="col-md-12 text-center">
-				<ul class="social-icons-footer">
-					<li><a href="https://www.instagram.com/navas_sherif_/"><i class="fa fa-instagram"></i></a></li>
-					<li><a href="https://github.com/navassherif98"><i class="fa fa-github"></i></a></li>
-					<li><a href="https://www.linkedin.com/in/navassherif/"><i class="fa fa-linkedin"></i></a></li>
-					<li><a href="https://www.linkedin.com/in/navassherif/"><i class="fa fa-hackerank"></i></a></li>
-				</ul>
-				<p>© 2021 NS CREATIONS</p>
-			</div>
-			
-		</div>
-	</footer>
-	<!-- // FOOTER END -->
-
-
-
-
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.7.13/lottie.min.js" integrity="sha512-srGxQe2w7s50+5/nNgEVKYtBm15zRylJwdjxYnGEZr3mmHFJKFjA/ImA2OKizVzoIDX8XISMHDI1+az9pnumbQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-    <!-- js plugin -->
-	<script src="assets/js/jquery.js"></script>
-	<script src="assets/js/bootstrap.min.js"></script>
-	<script src="assets/js/jquery.stellar.min.js"></script>
-	<script src="assets/js/text-rotate.js"></script>
-	<script src="assets/js/numscroller.js"></script>
-	<script src="assets/js/jquery.appear.js"></script>
-	<script src="assets/js/progress-bar.min.js"></script>
-	<script src="assets/js/jquery.mixitup.js"></script>
-	<script src="assets/js/jquery.magnific-popup.min.js"></script>
-	<script src="assets/js/magnific-popup-options.js"></script>
-	<script src="assets/js/jquery.flexslider-min.js"></script>
-	<script src="assets/js/aos.js"></script>
-	<script src="assets/js/jquery.form.js"></script>
-	<script src="assets/js/jquery.validate.min.js"></script>
-
-	<!-- main js -->
-	<script src="assets/js/main.js"></script>
-	
+<svg aria-hidden="true" class="svg-defs" focusable="false" xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-arrow-up-right" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></symbol>
+<symbol id="i-arrow-right" viewbox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"></path></symbol>
+<symbol id="i-arrow-down" viewbox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"></path></symbol>
+<symbol id="i-chevron" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></symbol>
+<symbol id="i-check" viewbox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></symbol>
+<symbol id="i-code" viewbox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-11-2 14"></path></symbol>
+<symbol id="i-brain" viewbox="0 0 24 24"><path d="M12 18V5.5a3 3 0 0 0-5.6-1.5A4.5 4.5 0 0 0 3 11a4 4 0 0 0 4 6.9M12 18V5.5a3 3 0 0 1 5.6-1.5A4.5 4.5 0 0 1 21 11a4 4 0 0 1-4 6.9M8 8h1m6 0h1m-8 6h2m4 0h2M7 18.1A4 4 0 0 0 12 21a4 4 0 0 0 5-2.9"></path></symbol>
+<symbol id="i-layers" viewbox="0 0 24 24"><path d="m12 2 9 5-9 5-9-5 9-5Zm-9 10 9 5 9-5M3 17l9 5 9-5"></path></symbol>
+<symbol id="i-database" viewbox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5M3 12c0 1.7 4 3 9 3s9-1.3 9-3"></path></symbol>
+<symbol id="i-briefcase" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="7"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a22 22 0 0 0 18 0"></path></symbol>
+<symbol id="i-pin" viewbox="0 0 24 24"><path d="M20 10c0 5.5-8 12-8 12S4 15.5 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></symbol>
+<symbol id="i-spark" viewbox="0 0 24 24"><path d="m12 2 2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4L12 2Z"></path></symbol>
+<symbol id="i-settings" viewbox="0 0 24 24"><path d="M12 2 14 4l3-.3.9 3 2.8 1.2-1.2 3 1.2 3-2.8 1.2-.9 3-3-.3-2 2-2-2-3 .3-.9-3-2.8-1.2 1.2-3-1.2-3 2.8-1.2.9-3L10 4l2-2Z"></path><circle cx="12" cy="11" r="3"></circle></symbol>
+<symbol id="i-linkedin" viewbox="0 0 24 24"><rect height="20" rx="4" width="20" x="2" y="2"></rect><path d="M7 10v7m0-10v.1M11 17v-7m0 3a3 3 0 0 1 6 0v4"></path></symbol>
+<symbol id="i-github" viewbox="0 0 24 24"><path d="M9 19c-5 1.5-5-2-7-2m14 5v-4a3.4 3.4 0 0 0-.9-2.6c3-.3 6.1-1.5 6.1-6.8a5.3 5.3 0 0 0-1.5-3.7 4.9 4.9 0 0 0-.1-3.7S18.5.9 16 2.6a13.5 13.5 0 0 0-8 0C5.5.9 4.4 1.2 4.4 1.2a4.9 4.9 0 0 0-.1 3.7 5.3 5.3 0 0 0-1.5 3.7c0 5.3 3.1 6.5 6.1 6.8A3.4 3.4 0 0 0 8 18v4"></path></symbol>
+<symbol id="i-mail" viewbox="0 0 24 24"><rect height="16" rx="2" width="20" x="2" y="4"></rect><path d="m3 6 9 7 9-7"></path></symbol>
+<symbol id="i-menu" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></symbol>
+<symbol id="i-x" viewbox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"></path></symbol>
+<symbol id="i-compass" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="m15.5 8.5-2.2 4.8-4.8 2.2 2.2-4.8 4.8-2.2Z"></path></symbol>
+<symbol id="i-cloud" viewbox="0 0 24 24"><path d="M7 19h11a4 4 0 0 0 .9-7.9A7 7 0 0 0 5.1 10 4.5 4.5 0 0 0 7 19Z"></path></symbol>
+<symbol id="i-flow" viewbox="0 0 24 24"><rect height="6" rx="1.5" width="7" x="3" y="3"></rect><rect height="6" rx="1.5" width="7" x="14" y="15"></rect><path d="M6.5 9v4.5a3 3 0 0 0 3 3H14M17.5 15v-4.5a3 3 0 0 0-3-3H10"></path></symbol>
+<symbol id="i-server" viewbox="0 0 24 24"><rect height="8" rx="2" width="18" x="3" y="3"></rect><rect height="8" rx="2" width="18" x="3" y="13"></rect><path d="M7 7h.01M7 17h.01M11 7h7M11 17h7"></path></symbol>
+<symbol id="i-zap" viewbox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-12h-7l0-8Z"></path></symbol>
+<symbol id="i-graduation" viewbox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 3v5c3 3 9 3 12 0v-5M22 9v8"></path></symbol>
+</svg>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header" id="top">
+<div class="container nav-inner">
+<a aria-label="Navas Sherif, back to top" class="brand" href="#top"><span aria-hidden="true" class="brand-mark"><img alt="" height="44" src="assets/navas-mark.svg" width="44"/></span><span class="brand-wordmark">Navas <strong>Sherif<span class="brand-dot">.</span></strong></span></a>
+<nav aria-label="Main navigation" class="primary-nav" id="primary-nav"><a href="#about">About</a><a href="#expertise">Skills</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#recommendations">Recommendations</a><a href="#contact">Contact</a><a class="mobile-only mobile-social" href="https://www.linkedin.com/in/navassherif" rel="noopener noreferrer" target="_blank">LinkedIn <svg class="icon"><use href="#i-arrow-up-right"></use></svg></a><a class="mobile-only mobile-social" download="Navas_Sherif_Resume.pdf" href="assets/Navas_Sherif_Resume.pdf">Download resume</a></nav>
+<a class="nav-cta" download="Navas_Sherif_Resume.pdf" href="assets/Navas_Sherif_Resume.pdf" rel="noopener noreferrer">Resume <svg aria-hidden="true" class="icon"><use href="#i-arrow-down"></use></svg></a>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="Open menu" class="menu-toggle"><svg class="icon icon-menu"><use href="#i-menu"></use></svg><svg class="icon icon-close"><use href="#i-x"></use></svg></button>
+</div>
+</header>
+<main id="main">
+<section aria-labelledby="hero-title" class="hero">
+<div class="hero-glow hero-glow-left"></div><div class="hero-glow hero-glow-right"></div>
+<div class="container hero-grid">
+<div class="hero-copy">
+<div class="eyebrow hero-eyebrow">AI / ML ENGINEERING · ENTERPRISE PLATFORMS</div>
+<p class="hero-hello">Hello, I'm</p>
+<h1 id="hero-title">Navas Sherif<span class="period">.</span></h1>
+<p class="hero-role">Senior AI/ML Engineer</p>
+<div class="hero-meta"><span><svg class="icon"><use href="#i-briefcase"></use></svg> Tiger Analytics</span><span class="meta-separator"></span><span><svg class="icon"><use href="#i-pin"></use></svg> Bengaluru, India</span></div>
+<p class="hero-description">I build <strong>enterprise AI platforms and agentic systems</strong>, backed by secure backend services, reusable engineering components, and experience across ML engineering and data platforms.</p>
+<div class="hero-actions"><a class="button button-primary" download="Navas_Sherif_Resume.pdf" href="assets/Navas_Sherif_Resume.pdf">Download resume <svg aria-hidden="true" class="icon"><use href="#i-arrow-down"></use></svg></a>
+<a class="button button-light" href="https://www.linkedin.com/in/navassherif" rel="noopener noreferrer" target="_blank"><svg class="icon"><use href="#i-linkedin"></use></svg> LinkedIn <svg class="icon small-up"><use href="#i-arrow-up-right"></use></svg></a>
+<a aria-label="Open GitHub profile" class="icon-button" href="https://github.com/navassherif98" rel="noopener noreferrer" target="_blank"><svg class="icon"><use href="#i-github"></use></svg></a>
+<a class="button button-light" href="mailto:navassherif2026@gmail.com">Email me <svg aria-hidden="true" class="icon"><use href="#i-arrow-up-right"></use></svg></a></div>
+</div>
+<div class="hero-art">
+<div class="art-circle art-circle-one"></div><div class="art-circle art-circle-two"></div>
+<div class="portrait-card"><img alt="Navas Sherif, smiling in a light cream shirt" decoding="async" fetchpriority="high" height="1075" src="assets/navas-portrait.webp" width="950"/></div>
+<div class="art-spark art-spark-top"><svg class="icon"><use href="#i-spark"></use></svg></div>
+</div>
+</div>
+<div class="container"><div aria-label="Specializations" class="hero-strip"><div class="strip-label">SPECIALIZATIONS</div><span>Enterprise AI &amp; Agentic Systems</span><i></i><span>Backend &amp; Platform Engineering</span><i></i><span>Cloud &amp; Data Engineering</span><i></i><span>Security &amp; Access Control</span></div></div>
+</section>
+<section aria-labelledby="about-title" class="section about-section" id="about">
+<div class="container about-grid">
+<div class="section-intro"><span class="eyebrow">01 / ABOUT ME</span><h2 id="about-title">An engineer who<br/><em>connects the dots.</em></h2></div>
+<div class="about-copy"><div><p class="lead">I'm a Senior AI/ML Engineer at <strong>Tiger Analytics</strong>, working on the software and platform capabilities behind enterprise agentic AI.</p><p>My career has evolved from <strong>data engineering at IQVIA</strong> into <strong>ML engineering and MLOps</strong>, and now into <strong>AI platforms, agentic systems and reusable SDK development</strong>. That foundation helps me approach AI work with a software engineering and data-platform mindset.</p><p>Having worked across data engineering, machine learning and backend systems, I enjoy bringing these different areas together to build intelligent applications and solve engineering challenges.</p><div class="about-links"><a class="text-link" href="#expertise">Explore technical expertise <svg class="icon"><use href="#i-arrow-right"></use></svg></a><a class="text-link muted" href="https://www.linkedin.com/in/navassherif" rel="noopener noreferrer" target="_blank">My LinkedIn <svg class="icon"><use href="#i-arrow-up-right"></use></svg></a></div></div></div>
+</div>
+</section>
+<section aria-labelledby="expertise-title" class="section expertise-section expertise-v5" id="expertise"><div class="container"><div class="section-head"><div><span class="eyebrow">02 / TECHNICAL EXPERTISE</span><h2 id="expertise-title">My engineering<br/><span class="blue-text">toolkit.</span></h2></div><p>A practical blend of agentic AI, software engineering, MLOps and cloud infrastructure—built on a strong data engineering foundation.</p></div><div class="skills-topline"><span class="skills-topline-dot"></span><span>TECHNICAL CAPABILITIES</span><span class="skills-topline-end">6 FOCUS AREAS</span></div><div class="skill-grid-v5"><article class="skill-card-v5 skill-featured"><div class="skill-card-top"><span class="skill-card-icon"><svg class="icon"><use href="#i-brain"></use></svg></span><span class="skill-count">01 / 06</span></div><h3>Agentic AI &amp; LLMs</h3><div aria-label="Agentic AI &amp; LLMs technologies" class="skill-chips"><span>LangChain</span><span>LangGraph</span><span>MCP</span><span>RAG</span><span>LLM evaluation</span><span>Guardrails</span></div><p class="skill-context">Enterprise AI engineering: agent lifecycle capabilities, backend integrations, and reusable SDK work.</p></article><article class="skill-card-v5"><div class="skill-card-top"><span class="skill-card-icon"><svg class="icon"><use href="#i-code"></use></svg></span><span class="skill-count">02 / 06</span></div><h3>Backend Engineering</h3><div aria-label="Backend Engineering technologies" class="skill-chips"><span>Python</span><span>FastAPI</span><span>REST APIs</span><span>SDK development</span></div><p class="skill-context">FastAPI backend services, authentication and authorization, and platform integrations at Tiger Analytics.</p></article><article class="skill-card-v5"><div class="skill-card-top"><span class="skill-card-icon"><svg class="icon"><use href="#i-flow"></use></svg></span><span class="skill-count">03 / 06</span></div><h3>ML Engineering &amp; MLOps</h3><div aria-label="ML Engineering &amp; MLOps technologies" class="skill-chips"><span>MLflow</span><span>Docker</span><span>Kubernetes</span><span>CI/CD</span><span>ML Core</span></div><p class="skill-context">ML Core platform: model lifecycle operations, integrations, cost monitoring, and reporting workflows.</p></article><article class="skill-card-v5 skill-cloud"><div class="skill-card-top"><span class="skill-card-icon"><svg class="icon"><use href="#i-cloud"></use></svg></span><span class="skill-count">04 / 06</span></div><h3>Cloud Platforms</h3><div aria-label="Cloud Platforms technologies" class="skill-chips"><span>AWS</span><span>Microsoft Azure</span><span>Google Cloud (GCP)</span></div><p class="skill-context">Hands-on experience across AWS, Microsoft Azure, and Google Cloud.</p></article><article class="skill-card-v5"><div class="skill-card-top"><span class="skill-card-icon"><svg class="icon"><use href="#i-database"></use></svg></span><span class="skill-count">05 / 06</span></div><h3>Data Engineering</h3><div aria-label="Data Engineering technologies" class="skill-chips"><span>PySpark</span><span>Apache Spark</span><span>Databricks</span><span>Scala</span><span>SQL</span><span>Airflow</span></div><p class="skill-context">IQVIA: Spark and Scala data processing, pipeline development, and legacy data modernization.</p></article><article class="skill-card-v5"><div class="skill-card-top"><span class="skill-card-icon"><svg class="icon"><use href="#i-layers"></use></svg></span><span class="skill-count">06 / 06</span></div><h3>Platform Engineering</h3><div aria-label="Platform Engineering technologies" class="skill-chips"><span>Agent lifecycle</span><span>Platform standardization</span><span>Reusable SDKs</span><span>Developer tooling</span></div><p class="skill-context">Reusable AI platform capabilities, technical guidance, and engineering standards for internal teams.</p></article></div><div class="skill-bottom-band"><span><svg class="icon"><use href="#i-zap"></use></svg> From agent workflows to dependable platforms</span><a class="text-link" href="#experience">See my experience <svg class="icon"><use href="#i-arrow-right"></use></svg></a></div></div></section>
+<section aria-labelledby="experience-title" class="section experience-section" id="experience"><div class="container"><div class="section-head"><div><span class="eyebrow">03 / PROFESSIONAL JOURNEY</span><h2 id="experience-title">From data platforms<br/><span class="blue-text">to enterprise AI.</span></h2></div><p>A career spanning big-data modernization, enterprise ML platforms, and backend engineering for agentic AI.</p></div><div class="experience-timeline"><article class="experience-item"><div class="timeline-node active"></div><div class="experience-company"><div class="company-lockup company-logo-v6"><a aria-label="Tiger Analytics website" href="https://www.tigeranalytics.com/" rel="noopener noreferrer" target="_blank"><span class="logo-text-fallback">Tiger Analytics</span><img alt="Tiger Analytics logo" class="company-logo-image" loading="lazy" onerror="this.style.display='none';this.previousElementSibling.style.display='inline'" onload="this.previousElementSibling.style.display='none'" src="assets/tiger-analytics.png"/></a></div><span class="company-location">Bengaluru, India</span><span class="company-roles-count">TWO ROLES · PROGRESSION</span></div><div class="experience-role-stack"><div class="experience-main role-card role-current"><div class="experience-title-row"><div><span class="current-pill"><span class="tiny-pulse"></span> CURRENT ROLE</span><h3>Senior AI/ML Engineer</h3><p class="company-name">Tiger Analytics</p></div><span class="time-label">Jan 2026 – Present</span></div><p class="experience-summary">Enterprise agentic AI platform engineering, secure backend development, and agentic solutions across multiple business domains.</p><ul class="highlights-list"><li>Developed Python and FastAPI backend services for an enterprise agentic AI platform, including authentication, authorization, and role-based access control (RBAC).</li><li>Built agentic AI solutions across banking, real estate, and automotive domains, adapting agent workflows to different business requirements.</li><li>Contributed to platform capabilities for agent creation and deployment, and developed reusable SDKs for evaluation, guardrails, observability, and authentication.</li><li>Built agentic AI solutions on Google Cloud using Google ADK, with reusable MCP integrations and tools for enterprise agent development.</li><li>Guided a small engineering team and participated in backend architecture and technical implementation decisions.</li></ul><div class="role-skill-line"><span>Focus</span><span>Agentic AI</span><span>FastAPI</span><span>Google ADK</span><span>MCP</span><span>RBAC</span><span>SDKs</span></div></div><div class="experience-main role-card role-previous-tiger"><div class="experience-title-row"><div><span class="past-pill">EARLIER ROLE</span><h3>Machine Learning Engineer</h3><p class="company-name">Tiger Analytics · ML Core</p></div><span class="time-label">Oct 2024 – Jan 2026</span></div><p class="experience-summary">ML Core platform work combining machine learning lifecycle engineering with data and cost analytics.</p><ul class="highlights-list"><li>Contributed to an enterprise MLOps platform supporting model development, training, evaluation, monitoring, and operational workflows.</li><li>Developed data processing and integration capabilities supporting ML platform operations.</li><li>Worked on cost data extraction, monitoring, and reporting pipelines to improve operational visibility.</li><li>Collaborated with platform engineers on reusable components and ML system integrations.</li></ul><div class="role-skill-line"><span>Focus</span><span>MLOps</span><span>ML platforms</span><span>Data pipelines</span><span>Cost analytics</span></div></div></div></article><article class="experience-item"><div class="timeline-node"></div><div class="experience-company"><div class="company-lockup company-logo-v6"><a aria-label="IQVIA website" href="https://www.iqvia.com/" rel="noopener noreferrer" target="_blank"><span class="logo-text-fallback">IQVIA</span><img alt="IQVIA logo" class="company-logo-image" loading="lazy" onerror="this.style.display='none';this.previousElementSibling.style.display='inline'" onload="this.previousElementSibling.style.display='none'" src="assets/iqvia.png"/></a></div><span class="company-location">Bengaluru, India</span></div><div class="experience-main"><div class="experience-title-row"><div><span class="past-pill">PREVIOUS EMPLOYER</span><h3>Associate Software Developer</h3><p class="company-name">IQVIA · Big Data &amp; Data Engineering</p></div><span class="time-label">Aug 2021 – Oct 2024</span></div><p class="experience-summary">Big-data modernization for pharmaceutical data, with ownership of backend processing components and Spark optimization.</p><ul class="highlights-list"><li>Owned backend data-processing components during migration of legacy mainframe workflows to big-data platforms.</li><li>Developed and optimized Spark / PySpark and Scala processing logic, Python utilities, SQL transformations, and data-reporting workflows.</li><li>Worked with Hadoop and Apache Airflow to support ETL, orchestration, and large-scale data processing.</li><li>Collaborated with engineering teams to understand requirements and deliver dependable processing components.</li></ul><div class="role-skill-line"><span>Focus</span><span>Spark / PySpark</span><span>Scala</span><span>SQL</span><span>Airflow</span><span>Python</span></div></div></article></div><div aria-labelledby="education-heading" class="education-block"><div class="education-header"><span class="eyebrow">EDUCATION</span><h3 id="education-heading">Technology meets business perspective.</h3></div><div class="education-grid"><div class="education-strip education-mba"><div class="education-icon"><svg class="icon"><use href="#i-graduation"></use></svg></div><div><span class="education-label">COMPLETED · POSTGRADUATE</span><h4>MBA — Data Science</h4><p>Amity University</p></div></div><div class="education-strip"><div class="education-icon"><svg class="icon"><use href="#i-graduation"></use></svg></div><div><span class="education-label">UNDERGRADUATE</span><h4>B.Tech — Computer Science</h4><p>Ahalia School of Engineering and Technology</p></div></div></div></div></div></section>
+<section aria-labelledby="credential-title" class="section credential-section" id="credentials"><div class="container"><div class="section-head"><div><span class="eyebrow">05 / CREDENTIALS</span><h2 id="credential-title">Certified foundations.<br/><span class="blue-text">Applied engineering.</span></h2></div><p>Issuer-linked certifications, a partner specialist credential, and selected professional training.</p></div><div class="credential-grid"><article class="credential-card cred-v6"><div class="cred-top"><span aria-label="Anthropic" class="cred-icon cred-brand"><img alt="Anthropic logo" src="assets/logo-anthropic.png"/></span><span class="cred-date">2026</span></div><span class="cred-issuer">Anthropic</span><h3>Claude Certified Architect – Professional</h3><p>Professional certification · 2026</p><div class="cred-bottom"><a class="cred-link" href="assets/badge-claude-certified-architect.png" rel="noopener noreferrer">View badge</a><a aria-label="Claude Certified Architect badge" class="credential-badge-link" href="assets/badge-claude-certified-architect.png"><img alt="Claude Certified Architect badge" class="credential-badge" height="70" loading="lazy" src="assets/badge-claude-certified-architect.png" width="70"/></a></div></article><article class="credential-card cred-v6"><div class="cred-top"><span aria-label="Google Cloud" class="cred-icon cred-brand"><img alt="Google Cloud logo" src="assets/logo-google-cloud.png"/></span><span class="cred-date">Oct 2026 · valid to Apr 2027</span></div><span class="cred-issuer">Google Cloud</span><h3>Gemini Enterprise Agent Development</h3><p>Certified Partner Specialist</p><div class="cred-bottom"><a class="cred-link" href="https://www.credly.com/badges/2782e129-6a8b-4077-8f4d-2e7926c0cb3f" rel="noopener noreferrer">View credential</a><a aria-label="Google Cloud Gemini Enterprise Agent Development badge" class="credential-badge-link" href="https://www.credly.com/badges/2782e129-6a8b-4077-8f4d-2e7926c0cb3f"><img alt="Google Cloud Gemini Enterprise Agent Development badge" class="credential-badge" height="70" loading="lazy" src="assets/badge-gemini-agent-development.png" width="70"/></a></div></article><article class="credential-card cred-v6"><div class="cred-top"><span aria-label="Google Cloud" class="cred-icon cred-brand"><img alt="Google Cloud logo" src="assets/logo-google-cloud.png"/></span><span class="cred-date">Partner specialist</span></div><span class="cred-issuer">Google Cloud</span><h3>Gemini Enterprise Deployment</h3><p>Certified Partner Specialist</p><div class="cred-bottom"><a class="cred-link" href="assets/badge-gemini-deployment.png" rel="noopener noreferrer">View badge</a><a aria-label="Google Cloud Gemini Enterprise Deployment badge" class="credential-badge-link" href="assets/badge-gemini-deployment.png"><img alt="Google Cloud Gemini Enterprise Deployment badge" class="credential-badge" height="70" loading="lazy" src="assets/badge-gemini-deployment.png" width="70"/></a></div></article><article class="credential-card cred-v6"><div class="cred-top"><span aria-label="Google Cloud" class="cred-icon cred-brand"><img alt="Google Cloud logo" src="assets/logo-google-cloud.png"/></span><span class="cred-date">Dec 2025 · valid to Dec 2027</span></div><span class="cred-issuer">Google Cloud</span><h3>Professional Data Engineer</h3><p>Professional certification</p><div class="cred-bottom"><a class="cred-link" href="https://www.credly.com/earner/earned/badge/b404c2e3-8856-455d-853b-392e5bbbc912" rel="noopener noreferrer">View credential</a><a aria-label="Google Cloud Professional Data Engineer badge" class="credential-badge-link" href="https://www.credly.com/earner/earned/badge/b404c2e3-8856-455d-853b-392e5bbbc912"><img alt="Google Cloud Professional Data Engineer badge" class="credential-badge" height="70" loading="lazy" src="assets/badge-google-cloud-professional-data-engineer.png" width="70"/></a></div></article><article class="credential-card cred-v6"><div class="cred-top"><span aria-label="Databricks" class="cred-icon cred-brand"><img alt="Databricks logo" src="assets/logo-databricks.png"/></span><span class="cred-date">Jun 2025 · valid to Jun 2027</span></div><span class="cred-issuer">Databricks</span><h3>Data Engineer Professional</h3><p>Professional certification</p><div class="cred-bottom"><a class="cred-link" href="https://credentials.databricks.com/2e3528a8-78c8-4ba9-9d06-231cabe9fe93#acc.m045jpEL" rel="noopener noreferrer">View credential</a><a aria-label="Databricks Data Engineer Professional badge" class="credential-badge-link" href="https://credentials.databricks.com/2e3528a8-78c8-4ba9-9d06-231cabe9fe93#acc.m045jpEL"><img alt="Databricks Data Engineer Professional badge" class="credential-badge" height="70" loading="lazy" src="assets/badge-databricks-data-engineer-pro.png" width="70"/></a></div></article><article class="credential-card cred-v6"><div class="cred-top"><span aria-label="Databricks" class="cred-icon cred-brand"><img alt="Databricks logo" src="assets/logo-databricks.png"/></span><span class="cred-date">Sep 2025 · valid to Sep 2027</span></div><span class="cred-issuer">Databricks</span><h3>Machine Learning Engineer Associate</h3><p>Associate certification</p><div class="cred-bottom"><a class="cred-link" href="https://credentials.databricks.com/4f020114-689b-4406-a156-1eae84fb4c82#acc.aAZuMV32" rel="noopener noreferrer">View credential</a><a aria-label="Databricks Machine Learning Engineer Associate badge" class="credential-badge-link" href="https://credentials.databricks.com/4f020114-689b-4406-a156-1eae84fb4c82#acc.aAZuMV32"><img alt="Databricks Machine Learning Engineer Associate badge" class="credential-badge" height="70" loading="lazy" src="assets/badge-databricks-ml-associate.png" width="70"/></a></div></article></div><details class="more-credentials"><summary>View additional credentials &amp; training <span aria-hidden="true">+</span></summary><div class="extra-credential-list"><div class="extra-credential-item"><div><strong>Microsoft Certified: Azure Fundamentals</strong><span>Microsoft · Jan 2023</span></div><a href="https://www.credly.com/badges/03a1bf08-1356-4f6e-9127-d3106e36714f" rel="noopener noreferrer" target="_blank">Credential ↗</a></div><div class="extra-credential-item"><div><strong>Partner Training — Financial Services GenAI &amp; LLM</strong><span>Databricks Academy · Feb 2026</span></div><a href="https://credentials.databricks.com/fa0470c0-c5d7-4d81-9488-1545c5fdbc41#acc.wuHoPa6Q" rel="noopener noreferrer" target="_blank">Credential ↗</a></div><div class="extra-credential-item"><div><strong>Azure Databricks &amp; Spark for Data Engineers</strong><span>Udemy course completion · Dec 2023</span></div><a href="https://udemy-certificate.s3.amazonaws.com/image/UC-d44e0969-872d-496b-8ed6-0217e04a9d25.jpg" rel="noopener noreferrer" target="_blank">Credential ↗</a></div><div class="extra-credential-item"><div><strong>IBM Data Science Specialization</strong><span>IBM / Coursera · Aug 2021</span></div></div><div class="extra-credential-item"><div><strong>Python for Data Science and Machine Learning Bootcamp</strong><span>Udemy course completion · Apr 2021</span></div></div></div></details></div></section>
+<section aria-labelledby="recs-title" class="section recommendations-section" id="recommendations"><div class="container"><div class="section-head"><div><span class="eyebrow">06 / COLLEAGUE RECOMMENDATIONS</span><h2 id="recs-title">Words from people<br/><span class="blue-text">I've worked with.</span></h2></div><p>Public recommendations from managers and teammates during my IQVIA data-engineering years.</p></div><div class="recommendation-grid"><article class="recommendation-card rec-featured"><span aria-hidden="true" class="rec-quotation">“</span><blockquote>His exceptional problem-solving skills and attention to detail were instrumental in its success.</blockquote><details class="rec-full"><summary>Read full recommendation</summary><p>I had the pleasure of working closely with Navas on a challenging project. His exceptional problem-solving skills and attention to detail were instrumental in its success. I highly recommend Navas for his dedication, professionalism, and ability to deliver results.</p></details><div class="rec-author"><div aria-hidden="true" class="rec-avatar">AB</div><div><a href="https://www.linkedin.com/in/anitha-beedannagari-49105b205/" rel="noopener noreferrer" target="_blank">Anitha Beedannagari <svg class="icon"><use href="#i-arrow-up-right"></use></svg></a><p>Senior Data Engineer at Wells Fargo</p><small>Former teammate · Aug 5, 2024</small></div></div></article><article class="recommendation-card"><span aria-hidden="true" class="rec-quotation">“</span><blockquote>Further, he communicates effectively with all level of stakeholders, which makes him a great asset I think.</blockquote><details class="rec-full"><summary>Read full recommendation</summary><p>I had the pleasure of working with Navas on a big data re-platforming project during my tenure at IQVIA. Navas is a very skilled data engineer, with sound expertise in several technologies, including but not limited to Hadoop, Spark, Scala, Python, SQL and so on. A strong team player, Navas demonstrates great collaboration and professionalism. He has the ability to quickly comprehend complex business requirements, and turn around pretty quicly with quality deliverable. Further, he communicates effectively with all level of stakeholders, which makes him a great asset I think. Overall, I would highly recommend Navas for any team/project, and wish him all the best!</p></details><div class="rec-author"><div aria-hidden="true" class="rec-avatar">IA</div><div><a href="https://www.linkedin.com/in/iftekhar-alam-au/" rel="noopener noreferrer" target="_blank">Iftekhar Alam <svg class="icon"><use href="#i-arrow-up-right"></use></svg></a><p>Cofounder &amp; Director at Cognix Labs</p><small>Former manager · Jul 2, 2024</small></div></div></article><article class="recommendation-card"><span aria-hidden="true" class="rec-quotation">“</span><blockquote>His collaborative approach and consistent delivery of results makes him a perfect resource for any team he would be working for.</blockquote><details class="rec-full"><summary>Read full recommendation</summary><p>I would like to recommend Navas as he is very good in technologies like Big Data with Scala and Python knowledge. Also he understands business requirements and implements it very quickly. His collaborative approach and consistent delivery of results makes him a perfect resource for any team he would be working for.</p></details><div class="rec-author"><div aria-hidden="true" class="rec-avatar">MS</div><div><a href="https://www.linkedin.com/in/maheshomsharma/" rel="noopener noreferrer" target="_blank">Mahesh Sharma <svg class="icon"><use href="#i-arrow-up-right"></use></svg></a><p>Senior Data Engineer</p><small>Former manager · Mar 13, 2024</small></div></div></article><article class="recommendation-card"><span aria-hidden="true" class="rec-quotation">“</span><blockquote>His collaborative nature and ability to deliver results on time makes him a valuable asset to any team or project.</blockquote><details class="rec-full"><summary>Read full recommendation</summary><p>I highly recommend Navas for his exceptional professionalism, dedication, and expertise in Spark and Scala. His collaborative nature and ability to deliver results on time makes him a valuable asset to any team or project.</p></details><div class="rec-author"><div aria-hidden="true" class="rec-avatar">DL</div><div><a href="https://www.linkedin.com/in/lakhaiyar/" rel="noopener noreferrer" target="_blank">Dipankar Lakhaiyar <svg class="icon"><use href="#i-arrow-up-right"></use></svg></a><p>Senior Data Engineer at Walmart</p><small>Former teammate · Feb 10, 2024</small></div></div></article></div></div></section><section aria-labelledby="contact-title" class="section contact-section" id="contact"><div class="container contact-inner"><span class="eyebrow">07 / LET'S CONNECT</span><h2 id="contact-title">Open to the next<br/><span class="blue-text">engineering challenge.</span></h2><p>For Senior AI/ML, Applied AI and enterprise platform engineering conversations, reach out directly or download my resume.</p><div class="contact-actions"><a class="button button-primary" href="mailto:navassherif2026@gmail.com">Email me</a><a class="button button-light" download="Navas_Sherif_Resume.pdf" href="assets/Navas_Sherif_Resume.pdf">Download resume</a><a class="button button-light" href="https://www.linkedin.com/in/navassherif" rel="noopener noreferrer" target="_blank">LinkedIn</a></div><div class="direct-contact"><a href="mailto:navassherif2026@gmail.com">navassherif2026@gmail.com</a><span aria-hidden="true">·</span><a href="tel:+918921954946">+91 89219 54946</a><span aria-hidden="true">·</span><span>Bengaluru, India</span></div></div></section>
+</main>
+<footer class="site-footer"><div class="container footer-inner footer-minimal"><p>© 2026 Navas Sherif</p><a href="#top">Back to top ↑</a></div></footer>
 </body>
 </html>

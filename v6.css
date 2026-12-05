@@ -1,0 +1,194 @@
+/* Portfolio v5 — clarity-first design refinement. Preserve v3/v4's editorial visual language. */
+:root{--muted:#566b85}
+.primary-nav{gap:21px}
+.primary-nav>a:not(.mobile-social){font-size:12.5px}
+.hero-description{max-width:600px}
+.hero-eyebrow{color:#366cb1}
+.hero-strip{white-space:normal}
+.section-head>p{color:#526780}
+.about-copy p{color:#566983}
+
+/* Technical expertise: no hidden technologies, scroll traps, proficiency scores or redundant map. */
+.expertise-v5{background:radial-gradient(ellipse at 3% 0%,#e8f2ff 0%,transparent 42%),linear-gradient(155deg,#f3f8ff,#f8fbff 65%,#eef5ff)}
+.expertise-v5 .section-head{margin-bottom:30px}
+.skills-topline{display:flex;align-items:center;gap:10px;padding:0 1px 15px;color:#4c6e99;font-size:11px;font-weight:800;letter-spacing:1.35px}
+.skills-topline-dot{width:8px;height:8px;background:#1b74e8;border-radius:50%;box-shadow:0 0 0 5px rgba(28,118,233,.12)}
+.skills-topline-end{margin-left:auto;color:#8296b0;font-size:10px}
+.skill-grid-v5{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.skill-card-v5{--card-accent:#135dc7;position:relative;display:flex;flex-direction:column;min-height:245px;min-width:0;background:#fff;border:1px solid #dbe7f5;border-radius:19px;padding:24px 23px 25px;box-shadow:0 9px 26px rgba(28,70,129,.035);transition:border-color .2s,transform .24s,box-shadow .24s;overflow:hidden}
+.skill-card-v5:after{content:"";height:3px;position:absolute;left:23px;right:23px;bottom:0;background:linear-gradient(90deg,#1774ea,#9cc9fc);border-radius:3px;opacity:0;transform:scaleX(.55);transition:opacity .2s,transform .2s}
+.skill-card-v5:hover{transform:translateY(-4px);border-color:#a9cbf7;box-shadow:0 18px 35px rgba(24,85,161,.09)}
+.skill-card-v5:hover:after{opacity:1;transform:scaleX(1)}
+.skill-featured{background:linear-gradient(150deg,#ffffff,#f0f6ff);border-color:#bbd6f8}
+.skill-cloud{background:linear-gradient(150deg,#ffffff,#f4f9ff)}
+.skill-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:19px}
+.skill-card-icon{width:47px;height:47px;border-radius:13px;display:grid;place-items:center;background:#e8f2ff;color:#146ee1}
+.skill-card-icon .icon{width:25px;height:25px}
+.skill-count{font-size:11px;font-weight:800;color:#849cb9;letter-spacing:.6px}
+.skill-card-v5 h3{font:800 17px/1.35 Manrope,system-ui,sans-serif;letter-spacing:-.5px;margin:0 0 17px;color:#172947}
+.skill-chips{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;margin-top:auto}
+.skill-chips span{display:inline-flex;align-items:center;min-height:29px;padding:6px 10px;border:1px solid #dce7f5;background:#f5f9ff;border-radius:8px;font-size:12px;line-height:1.3;color:#385371;font-weight:700}
+.skill-featured .skill-chips span{border-color:#cddff6;background:#eaf3ff;color:#195ca8}
+.skill-bottom-band{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:21px 0 0;color:#536f91;font-size:12px;font-weight:700}
+.skill-bottom-band>span{display:inline-flex;gap:8px;align-items:center}
+.skill-bottom-band .icon{width:17px;height:17px;color:#2978d5}
+.skill-bottom-band .text-link{font-size:12px}
+
+/* Work history adjustments — dates and employer names remain readable. */
+.experience-section .experience-timeline{margin-top:12px}
+.experience-section .experience-company{padding-top:24px}
+.company-text-lockup{background:#fff!important;justify-content:flex-start!important;min-height:84px!important;padding:19px 21px!important}
+.company-name-label{font-family:Manrope,system-ui,sans-serif;font-weight:800;font-size:25px;line-height:1.03;letter-spacing:-1.5px;color:#172e4d}
+.company-name-label strong{font-size:17px;color:#0c64d4;letter-spacing:-.7px}
+.company-iqvia .company-name-label{font-size:30px;color:#187fb8;letter-spacing:1.1px}
+.role-card{min-width:0}
+.role-card+.role-card:before{background:#c9dcf6}
+.experience-main .time-label{line-height:1.3;font-size:11px;white-space:normal;text-align:right;max-width:147px}
+.experience-main .highlights-list{font-size:13px;color:#526780}
+.experience-main .highlights-list li{margin-bottom:10px}
+.experience-summary{font-size:14px;color:#354d6e}
+.role-skill-line{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:20px;padding-top:16px;border-top:1px solid #e7eef8}
+.role-skill-line span{font-size:11px;line-height:1.4;border-radius:7px;padding:5px 8px;background:#f1f6fd;border:1px solid #e0eaf7;color:#43617d;font-weight:800}
+.role-skill-line span:first-child{background:transparent;color:#8a9aae;border:0;padding-left:0;letter-spacing:.55px;text-transform:uppercase}
+.education-block{margin-top:40px}
+.education-strip h4{font-size:15px}
+
+/* Engineering work: cards contain content, not false link affordances. */
+.v5-work-card{min-height:292px}
+.v5-work-card .work-bottom{padding-top:14px}
+.v5-work-card .work-icon{background:#e5f0ff}
+.v5-work-card .work-card-number{font-size:11px}
+.v5-work-card h3{font-size:20px}
+.v5-work-card p{font-size:13px;color:#566b85;line-height:1.8}
+
+/* Credentials give visible, externally checkable trust signals. */
+.credential-section{background:#fff}
+.credential-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.credential-card{display:flex;flex-direction:column;min-height:248px;border:1px solid #e1e9f4;border-radius:17px;background:#fff;padding:23px 23px 22px;box-shadow:0 12px 28px rgba(29,67,121,.045);transition:transform .2s,box-shadow .2s}
+.credential-card:hover{transform:translateY(-3px);box-shadow:0 18px 35px rgba(29,67,121,.09)}
+.cred-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+.cred-icon{width:44px;height:44px;border-radius:12px;background:#122b50;color:#e2efff;display:grid;place-items:center;font:800 21px Manrope,system-ui,sans-serif}
+.credential-card:nth-child(3) .cred-icon{background:#eaf3ff;color:#1069db}
+.cred-date{color:#6c809c;font-size:12px;font-weight:700}
+.cred-issuer{font-size:11px;color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:1px}
+.credential-card h3{margin:8px 0 5px;font:800 18px/1.38 Manrope,system-ui,sans-serif;color:#152845;letter-spacing:-.4px}
+.credential-card p{font-size:12px;color:#647891;margin:0 0 22px}
+.cred-link{color:#0f60c9;font-size:12px;font-weight:800;display:inline-flex;align-items:center;gap:6px;margin-top:auto}
+.cred-link .icon{width:15px;height:15px}
+.cred-link:hover{text-decoration:underline}
+
+/* Recommendations — all four quotes unabridged, deliberately no artificially generated photos. */
+.recommendations-section{background:linear-gradient(155deg,#f1f7ff,#f9fbff)}
+.recommendation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
+.recommendation-card{display:flex;flex-direction:column;background:#fff;border:1px solid #e0eaf6;border-radius:18px;padding:26px 27px 25px;box-shadow:0 10px 29px rgba(37,83,138,.035);min-width:0}
+.recommendation-card.rec-featured{border-color:#bcd7f9;box-shadow:0 13px 31px rgba(36,101,173,.07)}
+.rec-quotation{display:block;font:800 48px/0.85 Georgia,serif;color:#6da5eb;height:34px}
+.recommendation-card blockquote{font-size:14px;line-height:1.85;color:#354b67;margin:13px 0 29px;font-weight:500;flex:1;overflow-wrap:anywhere}
+.rec-author{display:flex;gap:12px;align-items:center;padding-top:15px;border-top:1px solid #e9eef6;min-width:0}
+.rec-avatar{width:42px;height:42px;display:grid;place-items:center;flex:none;border-radius:50%;background:#e9f2ff;color:#1e6bc5;font-weight:800;font-size:12px}
+.rec-author a{font-weight:800;font-size:13px;color:#15335a;display:inline-flex;gap:5px;align-items:center}
+.rec-author a .icon{height:14px;width:14px;color:#327fe2}
+.rec-author a:hover{color:var(--blue)}
+.rec-author p{font-size:11px;line-height:1.4;color:#667b96;margin:2px 0 0}
+.rec-author small{font-size:10px;color:#8091a7;font-weight:700}
+
+/* Polished, accessible responsiveness. */
+@media(max-width:1140px){.primary-nav{gap:14px}.primary-nav>a:not(.mobile-social){font-size:12px}.nav-cta{padding-inline:12px}.skill-grid-v5{gap:13px}.skill-card-v5{padding:21px 19px 23px}}
+@media(max-width:1020px){.nav-cta{display:none}.primary-nav{margin-left:auto}.skill-card-v5 h3{font-size:15px}.experience-item{grid-template-columns:190px minmax(0,1fr);gap:22px}.company-lockup{width:180px}}
+@media(max-width:780px){.skill-grid-v5,.credential-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.skill-card-v5{min-height:230px}.primary-nav{gap:0}.primary-nav>a:not(.mobile-social){font-size:14px}.recommendation-grid{grid-template-columns:1fr}.experience-item{grid-template-columns:1fr}.company-lockup{width:194px}.company-text-lockup{min-height:72px!important}.skills-topline{font-size:10px}.skill-bottom-band{flex-wrap:wrap}.credential-card{min-height:235px}}
+@media(max-width:560px){.skill-grid-v5,.credential-grid{grid-template-columns:1fr}.skill-card-v5{min-height:0;padding:22px 20px 24px}.skill-card-v5 h3{font-size:17px;margin-bottom:14px}.skill-chips span{font-size:12px;min-height:30px}.skills-topline{font-size:10px}.skill-bottom-band{align-items:flex-start}.credential-card{min-height:220px}.recommendation-card{padding:22px 20px}.recommendation-card blockquote{font-size:13px;line-height:1.8}.company-lockup{width:172px}.experience-main .time-label{max-width:135px;font-size:11px}.role-skill-line{margin-top:13px}.role-skill-line span{font-size:10px}.credential-section .section-head>p,.recommendations-section .section-head>p{max-width:100%}}
+@media(max-width:375px){.hero h1{font-size:44px;letter-spacing:-2.4px}.hero-role{font-size:23px}.experience-title-row{flex-direction:column}.experience-main .time-label{text-align:left}}
+@media(prefers-reduced-motion:reduce){.skill-card-v5,.credential-card{transition:none!important}.skill-card-v5:hover,.credential-card:hover{transform:none!important}}
+
+/* Portfolio v6 — recruiter-ready refinements */
+:root { --muted:#52657f; }
+a:focus-visible, button:focus-visible, summary:focus-visible {outline:3px solid #0655bf;outline-offset:4px}
+.hero-actions { gap:9px; }
+.hero-actions .button {min-height:47px;padding-inline:13px;}
+.hero-copy {padding-bottom:26px;}
+.hero-role {margin-bottom:13px;}
+.hero-description {max-width:635px;}
+.hero-strip {flex-wrap:wrap;row-gap:6px;white-space:normal;padding-block:15px}
+.skill-card-v5 {display:flex;flex-direction:column;}
+.skill-card-v5 .skill-context {margin:15px 0 0;color:#526681;font-size:12.5px;line-height:1.65;border-top:1px solid #e1e9f5;padding-top:13px;}
+.skill-count,.cred-date,.rec-author small,.skills-topline,.skills-topline-end {color:#536c8c!important;font-size:12px!important;}
+.cred-issuer {color:#2763ad!important;}
+.credential-grid {grid-template-columns:repeat(3,minmax(0,1fr));}
+.credential-card {display:flex;flex-direction:column;min-width:0;}
+.credential-card h3 {font-size:18px;}
+.credential-card .cred-top {align-items:flex-start;gap:8px;}
+.credential-card .cred-date {text-align:right;line-height:1.4;}
+.cred-v6 .cred-icon {font-size:19px;font-weight:800;}
+.cred-v6 .cred-link {margin-top:auto;padding-top:15px;}
+.more-credentials {margin-top:24px;background:white;border:1px solid #dce6f4;border-radius:16px;overflow:hidden;}
+.more-credentials > summary {display:flex;justify-content:space-between;align-items:center;cursor:pointer;padding:18px 22px;font-size:14px;font-weight:800;color:#17519f;list-style:none;}
+.more-credentials > summary::-webkit-details-marker{display:none}
+.more-credentials[open] summary span {transform:rotate(45deg)}
+.more-credentials summary span {transition:transform .2s;font-size:24px;line-height:1}
+.extra-credential-list {padding:0 22px 13px;}
+.extra-credential-item {display:flex;justify-content:space-between;gap:20px;align-items:center;padding:13px 0;border-top:1px solid #e4edf9;}
+.extra-credential-item div {display:flex;flex-direction:column;gap:3px;}
+.extra-credential-item strong {font-size:13.5px;color:#1c365d;}
+.extra-credential-item span {font-size:12.5px;color:#596c85;}
+.extra-credential-item a {white-space:nowrap;color:#075cc7;font-weight:750;font-size:13px;}
+.rec-full {margin:10px 0 15px;border-top:1px solid #e4eaf4;padding-top:12px;}
+.rec-full summary {color:#0b61cf;font-size:12.5px;font-weight:800;cursor:pointer;list-style:none;}
+.rec-full summary::-webkit-details-marker{display:none}
+.rec-full summary::after{content:' +';}
+.rec-full[open] summary::after{content:' −'}
+.rec-full p {font-size:13px;color:#485d7a;line-height:1.75;margin:12px 0 3px;}
+.recommendation-card blockquote {font-size:15px;line-height:1.8;}
+.company-logo-v6 {min-height:82px;display:grid;place-items:center;max-width:175px;overflow:hidden;background:#fff;border:1px solid #e4eaf3;border-radius:14px;}
+.company-logo-v6 a {width:100%;height:100%;min-height:80px;display:flex;justify-content:center;align-items:center;padding:9px;}
+.company-logo-image {display:block;object-fit:contain;max-width:100%;max-height:65px;width:auto;height:auto;}
+.logo-text-fallback {font-family:Manrope,system-ui,sans-serif;font-size:17px;font-weight:800;line-height:1.2;text-align:center;letter-spacing:-.7px;color:#1e3150;}
+.direct-contact {display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:12px;margin-top:25px;font-size:14px;color:#4c6384;font-weight:600;}
+.direct-contact a:hover {color:#075ccc;text-decoration:underline;text-underline-offset:3px;}
+.contact-actions {flex-wrap:wrap;}
+.experience-main li, .skill-chips span, .time-label, .rec-author small, .credential-card p, .role-skill-line span {font-size:12.5px;}
+.role-skill-line span:first-child {color:#536987;}
+@media (max-width:1080px){
+ .credential-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero h1{font-size:clamp(48px,6.2vw,80px);letter-spacing:-3px}
+ .hero-grid {grid-template-columns:minmax(0,1.2fr) minmax(275px,.8fr)}
+ .hero-actions {max-width:600px}
+}
+@media(max-width:780px){
+ .credential-grid{grid-template-columns:1fr}
+ .hero-actions .button {white-space:normal;}
+ .company-logo-v6 {min-height:67px;max-width:150px}
+ .company-logo-v6 a {min-height:65px}
+ .company-logo-image {max-height:48px}
+ .extra-credential-item{align-items:flex-start}
+ .extra-credential-item a{margin-top:4px}
+}
+@media(max-width:420px){
+ .hero-actions .button {font-size:12px;padding-inline:11px}
+ .direct-contact {font-size:12px;gap:8px}
+}
+@media print { .reveal-ready{opacity:1!important;transform:none!important} .site-header,.hero-scroll-hint,.menu-toggle{display:none!important} }
+
+/* Portfolio v6.1: approved visual-only polish. */
+.cred-icon.cred-brand{width:48px;height:48px;border-radius:13px;background:#f1f6fd;color:#1f3352;display:flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0;padding:8px}
+.credential-card:nth-child(3) .cred-icon.cred-brand{background:#f1f6fd;color:#1f3352}
+.cred-brand img{display:block;object-fit:contain;width:100%;height:100%}
+.cred-brand-fallback{font-size:9px;line-height:1.2;font-family:Manrope,system-ui,sans-serif;font-weight:800;text-align:center;letter-spacing:-.2px;word-break:break-word}
+.cred-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:auto;min-height:79px}
+.cred-v6 .cred-bottom .cred-link{margin-top:0;padding-top:0;flex-shrink:0}
+.credential-card p{margin-bottom:8px}
+.credential-badge-link{height:74px;width:74px;display:grid;place-items:center;flex-shrink:0;background:#f8fbff;border:1px solid #e7eef7;border-radius:12px;padding:5px;transition:background .2s,border-color .2s}
+.credential-badge-link:hover{background:#edf5ff;border-color:#b6d1f1}
+.credential-badge{display:block;width:100%;height:100%;object-fit:contain}
+.site-footer{background:#10254b;border-top:0}
+.footer-inner.footer-minimal{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-direction:row;padding:24px 0}
+.footer-minimal p{margin:0;color:#ffffff;font-size:13px;font-weight:600}
+.footer-minimal>a{font-size:13px;color:#d4e3f5;font-weight:700;text-decoration:none}
+.footer-minimal>a:hover,.footer-minimal>a:focus-visible{color:#ffffff;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:560px){.cred-bottom{min-height:70px}.credential-badge-link{width:64px;height:64px}.footer-inner.footer-minimal{flex-direction:row;align-items:center}.footer-minimal p,.footer-minimal>a{font-size:12px}}
+
+
+/* v6.3: robust local logo assets for company timeline and credential issuers. */
+.company-logo-v6 a { min-height:80px; }
+.company-logo-image { display:block; width:100%; max-width:150px; max-height:58px; height:auto; object-fit:contain; }
+.cred-icon.cred-brand { background:#fff; }
+.cred-brand img { display:block; width:100%; height:100%; max-width:100%; max-height:100%; object-fit:contain; }
