@@ -1,42 +1,7 @@
 # Navas Sherif — Portfolio
 
-A responsive personal portfolio for **Navas Sherif**, Senior AI/ML Engineer.
+This is my personal portfolio website showcasing my work, experience, and skills as a Senior AI/ML Engineer.
 
-**Live site:** https://navassherif98.github.io/Portfolio/
+It highlights my expertise in enterprise AI, agentic systems, machine learning, backend engineering, cloud platforms, and data engineering, along with my professional experience, certifications, recommendations, and resume.
 
-## About
-
-The portfolio highlights my experience across enterprise AI, agentic systems, AI/ML engineering, platform engineering, cloud, and data engineering.
-
-It includes:
-
-- Professional experience and career progression
-- Technical expertise and toolkit
-- Featured certifications and credentials
-- Colleague recommendations
-- Downloadable resume
-- Contact and social links
-
-## Tech Stack
-
-- HTML5
-- CSS3
-- JavaScript
-- Vanilla JavaScript animations
-- GitHub Pages
-
-## Run Locally
-
-No build step or package installation is required.
-
-```bash
-python -m http.server 8000
-```
-
-Open http://localhost:8000/ in a browser.
-
-## Contact
-
-- LinkedIn: https://www.linkedin.com/in/navassherif
-- GitHub: https://github.com/navassherif98
-- Email: navassherif2026@gmail.com
+**View the portfolio:** https://navassherif98.github.io/Portfolio/
